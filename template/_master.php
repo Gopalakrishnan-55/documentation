@@ -16,14 +16,13 @@ use ZealPHP\App;
 ?>
 <!doctype html>
 <html lang="en">
-<?php App::render('_head')  ?>
+<?php App::render('_head');  ?>
 
 <body data-bs-theme='light' class="fg-light">
 
 
-    <?php App::render($page)
-    ?>
-    <?php App::render('_footer')  ?>
+    <?php App::render($page); ?>
+    <?php App::render('_footer');  ?>
 </body>
 
 </html>

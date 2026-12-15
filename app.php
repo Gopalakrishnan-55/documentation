@@ -56,6 +56,9 @@ $app->addMiddleware(new SessionStartMiddleware());
 
 
 $app->route('/oauth', function () {
-    return App::render('_master', ['page' => 'pages/oauth/home',]);
+    return App::render('_master', [
+        'title' => 'OAuth',
+        'page' => 'pages/oauth/home',
+    ]);
 });
 $app->run();
